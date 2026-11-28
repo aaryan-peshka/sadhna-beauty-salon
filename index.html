@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sadhna Beauty Salon | Academy &amp; Studio — New Ashok Nagar, Delhi</title>
+<meta name="description" content="Sadhna Beauty Salon | Academy & Studio — ladies salon plus certified beauty academy in New Ashok Nagar, Delhi. Salon services and professional makeup, hair and beauty courses. Rated 4.9 on Google by 282 customers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <div class="preloader__mark">S</div>
+    <div class="preloader__name">Sadhna Beauty Salon | Academy & Studio</div>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <div class="preloader__count" id="preloaderCount">0%</div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR (desktop only) ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__progress"><span id="navProgress"></span></div>
+  <div class="nav__inner">
+    <a class="nav__brand" href="#home">
+      <!-- LOGO SLOT: replace this text mark with the business logo image if one exists.
+           Polish the original logo only — never redesign it. -->
+      <span class="nav__brand-mark">S</span>
+      <span class="nav__brand-text">Sadhna</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Price Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="nav__cta">Book Now</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="content">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <img class="hero__bg" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SIKv8aK6sX1g8MHzRYAKubFY7yNC-bMwdfUwx_BbQop-MdFch82V9s2KeEYHyjGnvf0i1ZIeMRYDa_WxMZBoGNbsdo5Vkkvuv8QNuk8yRfPnCKOoe41f04zaSb7XjGzs__-E4hQv0_pmo=w1200" alt="Long wavy hairstyle at Sadhna Beauty Salon" style="width:100%;height:100%;object-fit:cover;display:block">
+    <div class="hero__veil"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-rise>SALON · ACADEMY &amp; STUDIO &nbsp;·&nbsp; NEW ASHOK NAGAR</p>
+      <h1 class="hero__title" data-rise>Learn Beauty.<br><em>Live Beauty.</em></h1>
+      <p class="hero__sub" data-rise>New Ashok Nagar's salon, academy &amp; studio — expert services and certified beauty courses, rated 4.9 ★ on Google by 282 customers.</p>
+      <div class="hero__status" data-rise>
+        <span class="status-pill" id="statusPill">
+          <span class="status-pill__dot" id="statusDot"></span>
+          <span id="statusText">Checking hours…</span>
+        </span>
+      </div>
+      <div class="hero__actions" data-rise>
+        <a class="btn btn--gold" href="tel:+919650606897">Call to Book</a>
+        <a class="btn btn--ghost" href="https://wa.me/919650606897?text=Hi%20Sadhna%20Beauty%20Salon%20%7C%20Academy%20%26%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+    <a class="hero__scroll" href="#about" aria-label="Scroll down">Scroll<span></span></a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span>Hair Spa</span><i>✦</i><span>Bridal Makeup</span><i>✦</i><span>Balayage</span><i>✦</i>
+      <span>Signature Facials</span><i>✦</i><span>Manicure &amp; Pedicure</span><i>✦</i><span>Mehndi Art</span><i>✦</i>
+      <span>Keratin</span><i>✦</i><span>Party Makeup</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__media" data-rise="left">
+        <!-- IMAGE SLOT: about photo (team at work / interior detail) -->
+        <img class="slot slot--tall" src="https://lh3.googleusercontent.com/grass-cs/AABkmLd6FligbLBMkIAakfhe33JzXXjn9hj-oNXgdaHSqSUjunhEMRJRBjHYDs8R1PR0j73wtkNeVuYl2q64ZA1_sNRQf95QwsNrKe71YFbjNAcErwzY2X3GQh2BdHnOoBGLil9dAKjp=w1200" alt="Makeup artist dressing a bride at Sadhna Beauty Salon" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div class="about__text">
+        <p class="eyebrow" data-rise="right">OUR STORY</p>
+        <h2 class="h2" data-rise="right">A sanctuary of calm,<br><em>in the heart of the city</em></h2>
+        <p data-rise="right">Sadhna Beauty Salon | Academy &amp; Studio, in Block D, New Ashok Nagar, is both a full-service ladies salon and a professional beauty academy. We began with a simple belief — great styling is equal parts skill, honesty and atmosphere. Step in for a consultation, stay for the experience: trained stylists, premium products and a space designed to slow you down.</p>
+        <p data-rise="right">Alongside everyday salon services and bridal mornings, our Academy runs certified courses in makeup artistry, hair styling, beauty culture and nail art — hands-on training that turns students into professionals. It is why our guests and students rate us 4.9 ★ across 282 Google reviews.</p>
+        <div class="counters" data-rise="right">
+          <div class="counter"><span class="counter__num" data-count="10">0</span><span class="counter__plus">+</span><label>Years of Craft</label></div>
+          <div class="counter"><span class="counter__num" data-count="282">0</span><span class="counter__plus">+</span><label>Google Reviews</label></div>
+          <div class="counter"><span class="counter__num" data-count="4.9" data-decimal="1">0</span><span class="counter__plus">★</span><label>Google Rating</label></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--center" data-rise>WHAT WE DO</p>
+      <h2 class="h2 h2--center" data-rise>Signature <em>Services</em></h2>
+      <div class="cards">
+        <!-- Repeat this card pattern per service. Image slot per card. -->
+        <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SIKv8aK6sX1g8MHzRYAKubFY7yNC-bMwdfUwx_BbQop-MdFch82V9s2KeEYHyjGnvf0i1ZIeMRYDa_WxMZBoGNbsdo5Vkkvuv8QNuk8yRfPnCKOoe41f04zaSb7XjGzs__-E4hQv0_pmo=w800" alt="Long wavy hairstyle" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Haircut &amp; Styling</h3><p>Precision cuts and finishes tailored to your face, texture and lifestyle.</p><span class="card__price">from ₹449</span></div>
+        </article>
+        <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9Z3WrXS2G7osyihQKdGhlF-96y8Weog29sqa7otftAzVQDVza-fvMgTwIwcdp7ZVvKNk1_ZNupT_9mKs07ffnKBqTgoEUbvdHFPeqGf07bw0hg1ipOtNAGKDEnM0SxET7FGs0Hg=w800" alt="Sadhna Beauty Salon storefront at night" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Colour &amp; Balayage</h3><p>Global colour, highlights and seamless balayage with bond-care protection.</p><span class="card__price">from ₹2,799</span></div>
+        </article>
+        <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RmwkZrWOJHtJN4l0qGnzjAdS5DxJUiZQwMRXGkjm81dfl0X2md6ItBQ32CGhErtlnUrakTSJqAz60n-ADQIJob3_-tb0Ej8_MlZESfAUCCO2ufDrgQ_bw8dQ4-5F8dmVk1tcU=w800" alt="Sadhna Beauty Parlour street view" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Facials &amp; Skin</h3><p>Glow, hydra and anti-ageing rituals matched to your skin by our experts.</p><span class="card__price">from ₹1,099</span></div>
+        </article>
+        <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/grass-cs/AABkmLd6FligbLBMkIAakfhe33JzXXjn9hj-oNXgdaHSqSUjunhEMRJRBjHYDs8R1PR0j73wtkNeVuYl2q64ZA1_sNRQf95QwsNrKe71YFbjNAcErwzY2X3GQh2BdHnOoBGLil9dAKjp=w800" alt="Bride being dressed by our makeup artist" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Bridal Studio</h3><p>Complete bridal makeup, hair and draping — trials included, calm guaranteed.</p><span class="card__price">from ₹9,999</span></div>
+        </article>
+        <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9Z3WrXS2G7osyihQKdGhlF-96y8Weog29sqa7otftAzVQDVza-fvMgTwIwcdp7ZVvKNk1_ZNupT_9mKs07ffnKBqTgoEUbvdHFPeqGf07bw0hg1ipOtNAGKDEnM0SxET7FGs0Hg=w800" alt="Salon storefront signage" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Mani · Pedi · Nails</h3><p>Spa manicures, pedicures and nail art that finish the look, head to toe.</p><span class="card__price">from ₹599</span></div>
+        </article>
+                <article class="card" data-rise>
+          <img class="slot slot--card" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RekiB7qnKnFK6AU4QizQ8DvH3dKcXbQFmlC_MGFSY8iXnnPaM6FXF-tRP6EUn1tk2ndthkFr03QcyTxKsnXubjdVlwWK8zd6pZGAzrJJ-aoFrqECj_naTr8nWOU9ODId3QI5ouqA=w800" alt="Sadhna Beauty Parlour and Training Centre banner" style="width:100%;height:100%;object-fit:cover;display:block">
+          <div class="card__body"><h3>Academy &amp; Courses</h3><p>Certified makeup, hair and beauty courses with hands-on training and placement guidance.</p><span class="card__price">Admissions open</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICE MENU ============ -->
+  <section class="section pricing" id="pricing">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow eyebrow--center" data-rise>TRANSPARENT PRICING</p>
+      <h2 class="h2 h2--center" data-rise>The <em>Price Menu</em></h2>
+      <div class="tabs" data-rise role="tablist" aria-label="Price menu category">
+        <button class="tabs__btn is-active" id="tabFemale" role="tab" aria-selected="true" aria-controls="panelFemale">For Her</button>
+        <button class="tabs__btn" id="tabMale" role="tab" aria-selected="false" aria-controls="panelMale">Academy Courses</button>
+      </div>
+
+      <div class="panel is-active" id="panelFemale" role="tabpanel" aria-labelledby="tabFemale" data-rise>
+        <div class="price-row"><span>Haircut &amp; Finish</span><i></i><strong>₹449</strong></div>
+        <div class="price-row"><span>Hair Spa Ritual</span><i></i><strong>₹1,199</strong></div>
+        <div class="price-row"><span>Global Colour</span><i></i><strong>₹3,299</strong></div>
+        <div class="price-row"><span>Balayage / Highlights</span><i></i><strong>₹4,499</strong></div>
+        <div class="price-row"><span>Keratin Treatment</span><i></i><strong>₹5,999</strong></div>
+        <div class="price-row"><span>Signature Facial</span><i></i><strong>₹1,399</strong></div>
+        <div class="price-row"><span>Clean-Up</span><i></i><strong>₹549</strong></div>
+        <div class="price-row"><span>Party Makeup</span><i></i><strong>₹2,799</strong></div>
+      </div>
+
+      <div class="panel" id="panelMale" role="tabpanel" aria-labelledby="tabMale" hidden data-rise>
+        <div class="price-row"><span>Diploma in Makeup Artistry</span><i></i><strong>₹24,999</strong></div>
+        <div class="price-row"><span>Professional Hair Course</span><i></i><strong>₹19,999</strong></div>
+        <div class="price-row"><span>Beauty Culture Course</span><i></i><strong>₹14,999</strong></div>
+        <div class="price-row"><span>Nail Art Course</span><i></i><strong>₹9,999</strong></div>
+        <div class="price-row"><span>Mehndi Course</span><i></i><strong>₹4,999</strong></div>
+        <div class="price-row"><span>Self-Grooming Workshop</span><i></i><strong>₹2,999</strong></div>
+      </div>
+      <p class="pricing__note" data-rise>Prices are indicative starting prices. Final quote after a free in-salon consultation.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--center" data-rise>INSIDE THE STUDIO</p>
+      <h2 class="h2 h2--center" data-rise>The <em>Gallery</em></h2>
+      <div class="gallery__grid">
+        <button class="slot slot--gal" data-slot="gallery-1" data-caption="The studio floor" aria-label="Open photo: the studio floor"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd6FligbLBMkIAakfhe33JzXXjn9hj-oNXgdaHSqSUjunhEMRJRBjHYDs8R1PR0j73wtkNeVuYl2q64ZA1_sNRQf95QwsNrKe71YFbjNAcErwzY2X3GQh2BdHnOoBGLil9dAKjp=w800" alt="The studio floor" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+        <button class="slot slot--gal" data-slot="gallery-2" data-caption="Bridal morning" aria-label="Open photo: bridal morning"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SIKv8aK6sX1g8MHzRYAKubFY7yNC-bMwdfUwx_BbQop-MdFch82V9s2KeEYHyjGnvf0i1ZIeMRYDa_WxMZBoGNbsdo5Vkkvuv8QNuk8yRfPnCKOoe41f04zaSb7XjGzs__-E4hQv0_pmo=w800" alt="Bridal morning" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+        <button class="slot slot--gal" data-slot="gallery-3" data-caption="Colour work" aria-label="Open photo: colour work"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9Z3WrXS2G7osyihQKdGhlF-96y8Weog29sqa7otftAzVQDVza-fvMgTwIwcdp7ZVvKNk1_ZNupT_9mKs07ffnKBqTgoEUbvdHFPeqGf07bw0hg1ipOtNAGKDEnM0SxET7FGs0Hg=w800" alt="Colour work" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+        <button class="slot slot--gal" data-slot="gallery-4" data-caption="The wash lounge" aria-label="Open photo: the wash lounge"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RmwkZrWOJHtJN4l0qGnzjAdS5DxJUiZQwMRXGkjm81dfl0X2md6ItBQ32CGhErtlnUrakTSJqAz60n-ADQIJob3_-tb0Ej8_MlZESfAUCCO2ufDrgQ_bw8dQ4-5F8dmVk1tcU=w800" alt="The wash lounge" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+        <button class="slot slot--gal" data-slot="gallery-5" data-caption="Nail studio" aria-label="Open photo: nail studio"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RekiB7qnKnFK6AU4QizQ8DvH3dKcXbQFmlC_MGFSY8iXnnPaM6FXF-tRP6EUn1tk2ndthkFr03QcyTxKsnXubjdVlwWK8zd6pZGAzrJJ-aoFrqECj_naTr8nWOU9ODId3QI5ouqA=w800" alt="Nail studio" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+        <button class="slot slot--gal" data-slot="gallery-6" data-caption="Inside Sadhna Beauty Salon" aria-label="Open photo: inside Sadhna Beauty Salon"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd6FligbLBMkIAakfhe33JzXXjn9hj-oNXgdaHSqSUjunhEMRJRBjHYDs8R1PR0j73wtkNeVuYl2q64ZA1_sNRQf95QwsNrKe71YFbjNAcErwzY2X3GQh2BdHnOoBGLil9dAKjp=w800" alt="Inside Sadhna Beauty Salon" style="width:100%;height:100%;object-fit:cover;display:block"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--center" data-rise>KIND WORDS</p>
+      <h2 class="h2 h2--center" data-rise>Loved by <em>Our Clients</em></h2>
+      <p class="reviews__rating" data-rise>Rated 4.9 ★ on Google · 282 Google reviews</p>
+      <div class="reviews-marquee">
+        <div class="reviews-track" id="reviewsTrackA">
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“It's been 3 years of experience... awesome work and amazing staff.”</blockquote>
+                    <figcaption>Shakuntla Rana <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“Best parlour. Good makeup, good staff members, good behaviour.”</blockquote>
+                    <figcaption>Rrarthanamom <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“I feel really relaxed and she is really nice. I have done spa treatment multiple times, services are beautiful.”</blockquote>
+                    <figcaption>Deeksha Tomar <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“It's been 3 years of experience... awesome work and amazing staff.”</blockquote>
+                    <figcaption>Shakuntla Rana <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“Best parlour. Good makeup, good staff members, good behaviour.”</blockquote>
+                    <figcaption>Rrarthanamom <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“I feel really relaxed and she is really nice. I have done spa treatment multiple times, services are beautiful.”</blockquote>
+                    <figcaption>Deeksha Tomar <span>· Google Review</span></figcaption>
+                  </figure>
+        </div>
+      </div>
+      <div class="reviews-marquee">
+        <div class="reviews-track reverse" id="reviewsTrackB">
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“Best parlour. Good makeup, good staff members, good behaviour.”</blockquote>
+                    <figcaption>Rrarthanamom <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“I feel really relaxed and she is really nice. I have done spa treatment multiple times, services are beautiful.”</blockquote>
+                    <figcaption>Deeksha Tomar <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“It's been 3 years of experience... awesome work and amazing staff.”</blockquote>
+                    <figcaption>Shakuntla Rana <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“Best parlour. Good makeup, good staff members, good behaviour.”</blockquote>
+                    <figcaption>Rrarthanamom <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“I feel really relaxed and she is really nice. I have done spa treatment multiple times, services are beautiful.”</blockquote>
+                    <figcaption>Deeksha Tomar <span>· Google Review</span></figcaption>
+                  </figure>
+          <figure class="review">
+                    <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>“It's been 3 years of experience... awesome work and amazing staff.”</blockquote>
+                    <figcaption>Shakuntla Rana <span>· Google Review</span></figcaption>
+                  </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING / CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact__grid">
+      <div>
+        <p class="eyebrow" data-rise>VISIT US</p>
+        <h2 class="h2" data-rise>Book Your <em>Appointment</em></h2>
+        <p data-rise>Walk-ins are welcome, but weekends fill fast — call or WhatsApp ahead and we will keep a chair ready for you.</p>
+        <div class="contact__actions" data-rise>
+          <a class="btn btn--gold" href="tel:+919650606897">Call +91 96506 06897</a>
+          <a class="btn btn--dark" href="https://wa.me/919650606897?text=Hi%20Sadhna%20Beauty%20Salon%20%7C%20Academy%20%26%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Booking</a>
+          <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Sadhna+Beauty+Salon+Academy+%26+Studio+New+Ashok+Nagar+New+Delhi" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn--dark" href="https://www.instagram.com/sadhnabeautysalon/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <address class="contact__addr" data-rise>
+          Sadhna Beauty Salon | Academy &amp; Studio<br>
+          D-167 A, Block D, New Ashok Nagar,<br>
+          Delhi 110096
+        </address>
+      </div>
+      <div class="hours" data-rise>
+        <h3 class="hours__title">Opening Hours</h3>
+        <!-- Keep these hours in sync with OPEN_HOUR / CLOSE_HOUR in script.js -->
+        <table class="hours__table">
+          <tr><td>Monday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Thursday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Friday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Saturday</td><td>11:30 AM – 9:00 PM</td></tr>
+          <tr><td>Sunday</td><td>11:30 AM – 9:00 PM</td></tr>
+        </table>
+        <p class="hours__note">Hours shown in IST. Holiday hours may vary — please call ahead.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">Sadhna Beauty Salon | Academy & Studio</div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Price Menu</a><a href="#gallery">Gallery</a><a href="#contact">Book Now</a><a href="https://www.instagram.com/sadhnabeautysalon/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="footer__credit">© <span id="footerYear">2026</span> Sadhna Beauty Salon | Academy & Studio. All rights reserved. · Crafted with care.</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close photo viewer">×</button>
+  <div class="lightbox__stage" id="lightboxStage">
+    <div class="slot slot--lightbox" id="lightboxSlot"><span class="slot__label" id="lightboxLabel">PHOTO</span></div>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
