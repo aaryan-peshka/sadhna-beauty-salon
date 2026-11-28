@@ -57,7 +57,9 @@
     if (burger) {
       burger.classList.remove("is-open");
       burger.setAttribute("aria-expanded", "false");
+      burger.setAttribute("aria-label", "Open menu");
     }
+    document.body.classList.remove("menu-open");
     document.body.style.overflow = "";
   }
   if (burger && navLinks) {
@@ -65,11 +67,22 @@
       var open = navLinks.classList.toggle("is-open");
       burger.classList.toggle("is-open", open);
       burger.setAttribute("aria-expanded", String(open));
+      burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      document.body.classList.toggle("menu-open", open);
       document.body.style.overflow = open ? "hidden" : "";
     });
     navLinks.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
     });
+  }
+
+  /* ---------- reset the mobile menu when leaving the mobile breakpoint ---------- */
+  var mobileMq = window.matchMedia("(max-width: 720px)");
+  function onBreakpointChange(e) { if (!e.matches) closeMenu(); }
+  if (typeof mobileMq.addEventListener === "function") {
+    mobileMq.addEventListener("change", onBreakpointChange);
+  } else if (typeof mobileMq.addListener === "function") {
+    mobileMq.addListener(onBreakpointChange); // older Safari
   }
 
   /* ---------- custom cursor (fine pointers only) ---------- */

@@ -22,8 +22,8 @@
   --ease:cubic-bezier(.22,.8,.28,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;font-weight:300;overflow-x:hidden}
+html{scroll-behavior:smooth;overflow-x:hidden;overflow-x:clip}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;font-weight:300;overflow-x:hidden;overflow-x:clip}
 ::selection{background:var(--gold);color:#fff}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;background:none;border:none;color:inherit}
@@ -231,3 +231,82 @@ p{color:var(--ink-soft)}
   [data-rise]{opacity:1;transform:none;transition:none}
   .status-pill__dot{animation:none}
 }
+
+
+/* ============================================================
+   RESPONSIVE + HAMBURGER FIXES (mobile hardening pass)
+   ============================================================ */
+/* anchor targets clear the fixed nav */
+section[id]{scroll-margin-top:84px}
+
+/* lightbox: media capped, close button easily tappable */
+.slot--lightbox{width:min(92vw,640px);max-height:80vh}
+.lightbox__stage{max-width:92vw}
+.lightbox__close{width:48px;height:48px;display:flex;align-items:center;justify-content:center;top:10px;right:10px}
+
+@media (max-width:720px){
+  /* --- hamburger: bulletproof full-screen overlay menu ---
+     Panel sits below the nav inner (brand + burger stay visible
+     and tappable above it); burger is positioned so its z-index
+     actually applies (previously it did not -> panel covered it). */
+  .nav__inner{position:relative;z-index:130}
+  .nav__brand{position:relative;z-index:140}
+  .nav__links{
+    position:fixed;inset:0;z-index:120;
+    padding:104px 28px 36px;
+    justify-content:flex-start;align-items:stretch;
+    gap:6px;overflow-y:auto;overscroll-behavior:contain;
+    background:var(--ink);
+    visibility:hidden;transform:translateY(-102%);
+    transition:transform .55s var(--ease),visibility 0s linear .55s;
+  }
+  .nav__links.is-open{visibility:visible;transform:none;transition:transform .55s var(--ease),visibility 0s}
+  .nav__links a{display:flex;align-items:center;min-height:52px;padding:10px 6px;font-size:1.02rem}
+  .nav__cta{justify-content:center;margin-top:14px}
+  .nav__burger{position:relative;z-index:140;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+  body.menu-open .nav,body.menu-open .nav.is-scrolled{background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  body.menu-open .nav__brand,body.menu-open .nav.is-scrolled .nav__brand{color:#fff}
+  body.menu-open .nav__progress{opacity:0}
+
+  /* --- hero: clears fixed nav, no overlaps at 360px --- */
+  .hero__content{padding:118px 20px 84px}
+  .hero__title{font-size:clamp(2.45rem,10.5vw,5.6rem);overflow-wrap:break-word}
+  .hero__eyebrow{letter-spacing:.22em;font-size:.64rem;line-height:2}
+  .hero__sub{font-size:1rem}
+  .status-pill{max-width:100%;flex-wrap:wrap;justify-content:center;text-align:center}
+  .hero__actions .btn{flex:1 1 150px;text-align:center}
+  .hero__scroll{display:none}
+
+  /* --- type + long names --- */
+  .h2{font-size:clamp(1.75rem,7.4vw,3.2rem)}
+  .eyebrow{letter-spacing:.24em}
+  .preloader__name{font-size:.66rem;letter-spacing:.22em;padding:0 24px;line-height:2}
+  .footer__brand{font-size:1.12rem;letter-spacing:.16em;line-height:1.5;overflow-wrap:break-word}
+
+  /* --- counters: 2x2 wrap --- */
+  .counters{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px}
+  .counter__num{font-size:2.1rem}
+
+  /* --- pricing: full-width-friendly tabs, uncrushed rows --- */
+  .tabs{flex-wrap:wrap}
+  .tabs__btn{flex:1 1 140px;min-height:48px;padding:12px 10px;line-height:1.35;text-align:center}
+  .price-row{font-size:.95rem;gap:10px}
+  .price-row span{min-width:0}
+  .price-row strong{white-space:nowrap}
+
+  /* --- hours / contact / footer --- */
+  .hours{padding:24px 20px}
+  .hours__table{font-size:.88rem}
+  .hours__table td:last-child{white-space:nowrap}
+  .contact__actions .btn{flex:1 1 150px;text-align:center}
+  .footer__links{gap:18px}
+}
+
+@media (max-width:400px){
+  .nav__brand-text{letter-spacing:.16em;font-size:.74rem}
+}
+
+/* ===== LOGO WIRING ===== */
+.nav__brand-logo{width:44px;height:44px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);flex:0 0 auto;background:#fff}
+.preloader__logo{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);display:block;margin:0 auto}
+.footer__logo{width:40px;height:40px;border-radius:50%;object-fit:cover;vertical-align:-12px;margin-right:10px;border:1px solid var(--gold);background:#fff}
